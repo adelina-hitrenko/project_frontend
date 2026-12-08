@@ -1,0 +1,24 @@
+{
+  "name": "murkoty",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "build": "vite build --outDir dist/client && vite build --ssr src/server.jsx --outDir dist/server",
+    "start": "node server.js --production"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "react-router-dom": "6.30.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.0.2",
+    "vite": "8.0.13"
+  }
+}

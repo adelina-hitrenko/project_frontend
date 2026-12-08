@@ -1,0 +1,121 @@
+export const catSeed = [
+  {
+    id: "barsik",
+    name: "Барсік",
+    age: "3 роки",
+    personality: "Головний обіймач",
+    description:
+      "Рудий господар нашого підвіконня. Любить сонце, повільні ранки й засинати поруч із гостями. Якщо сів біля тебе — ти йому сподобалась.",
+    image: "/images/barsik.jpg",
+    adoptable: 0,
+  },
+  {
+    id: "snizhok",
+    name: "Сніжок",
+    age: "2 роки",
+    personality: "Маленький дослідник",
+    description:
+      "Найцікавіший до всього котик у кафе. Перевірить твою сумку, пограється вудочкою та вмоститься поруч. Шукає люблячу родину.",
+    image: "/images/snizhok.jpg",
+    adoptable: 1,
+  },
+  {
+    id: "luna",
+    name: "Луна",
+    age: "4 роки",
+    personality: "Королева спокою",
+    description:
+      "Луна знає, що найкращі розмови відбуваються пошепки. Їй подобається тиша та ніжні погладжування, коли вона сама прийде до тебе.",
+    image: "/images/luna.jpg",
+    adoptable: 0,
+  },
+  {
+    id: "persyk",
+    name: "Персик",
+    age: "1 рік",
+    personality: "Мисливець за іграшками",
+    description:
+      "Наш наймолодший резидент, який завжди готовий гратися. Після активної гри солодко спить у своєму кошику. Шукає відповідальну родину.",
+    image: "/images/persyk.jpg",
+    adoptable: 1,
+  },
+];
+export const menuSeed = [
+  {
+    id: "cappuccino",
+    name: "Капучино",
+    category: "Кава",
+    price: 85,
+    description: "Подвійний еспресо, ніжна молочна пінка · 250 мл",
+    image: "/images/coffee.jpg",
+  },
+  {
+    id: "latte",
+    name: "Лате",
+    category: "Кава",
+    price: 95,
+    description: "М’яка кава з молоком · 300 мл",
+    image: "/images/coffee.jpg",
+  },
+  {
+    id: "flat-white",
+    name: "Флет-вайт",
+    category: "Кава",
+    price: 90,
+    description: "Насичений подвійний еспресо з молоком · 180 мл",
+    image: "/images/coffee.jpg",
+  },
+  {
+    id: "matcha",
+    name: "Матча-лате",
+    category: "Без кави",
+    price: 110,
+    description: "Японська матча з молоком · 300 мл",
+    image: "/images/matcha.jpg",
+  },
+  {
+    id: "tea",
+    name: "Обліпиховий чай",
+    category: "Без кави",
+    price: 95,
+    description: "Обліпиха, апельсин і мед · 400 мл",
+    image: "/images/tea.jpg",
+  },
+  {
+    id: "ice-matcha",
+    name: "Айс-матча",
+    category: "Холодні напої",
+    price: 120,
+    description: "Матча з молоком та льодом · 350 мл",
+    image: "/images/matcha.jpg",
+  },
+  {
+    id: "cheesecake",
+    name: "Чизкейк з ягодами",
+    category: "Десерти",
+    price: 145,
+    description: "Ніжний вершковий чизкейк та ягідний соус · 150 г",
+    image: "/images/dessert.jpg",
+  },
+  {
+    id: "brownie",
+    name: "Шоколадний брауні",
+    category: "Десерти",
+    price: 105,
+    description: "Темний шоколад і волоський горіх · 100 г",
+    image: "/images/brownie.jpg",
+  },
+];
+export const slots = [
+  "10:00",
+  "11:00",
+  "12:00",
+  "13:00",
+  "14:00",
+  "15:00",
+  "16:00",
+  "17:00",
+  "18:00",
+  "19:00",
+];
+export const categories = ["Кава", "Без кави", "Холодні напої", "Десерти"];
